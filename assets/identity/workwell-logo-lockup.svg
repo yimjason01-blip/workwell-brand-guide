@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+  <title id="title">WorkWell logo lockup</title>
+  <desc id="desc">WorkWell wordmark with the threshold mark.</desc>
+  <rect width="760" height="180" rx="32" fill="#F6F0E4"/>
+  <g transform="translate(34 26) scale(.5)">
+    <rect width="256" height="256" rx="44" fill="#F6F0E4"/>
+    <path d="M70 188V72h116v116" fill="none" stroke="#12342F" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M54 184c30 0 43-34 74-34s44 34 74 34" fill="none" stroke="#2D7A64" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M96 106h64" fill="none" stroke="#C9794B" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <text x="190" y="109" fill="#12342F" font-family="Public Sans, Inter, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-4">WorkWell</text>
+  <text x="194" y="142" fill="#60716A" font-family="Public Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.8">ALTERNATIVE HEALTH ACCESS</text>
+</svg>
